@@ -4,635 +4,636 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radke Company — Mobile Car Detailing South Brisbane, Logan &amp; Ipswich</title>
-<meta name="description" content="Mobile car detailing across South Brisbane, Logan, Ipswich and surrounds. Interior, exterior or both — we come to you. See packages and prices, and request a quote in a minute.">
-<meta name="theme-color" content="#0d0d0f">
-<meta property="og:title" content="Radke Company — Mobile Car Detailing South Brisbane, Logan &amp; Ipswich">
-<meta property="og:description" content="Showroom-clean, at your driveway. Packages from $60. Request a quote online.">
+<meta name="description" content="Mobile car detailing across South Brisbane, Logan, Ipswich and surrounds. Interior, exterior or both. We come to you. See packages and prices, and request a quote in a minute.">
+<meta name="theme-color" content="#0b0905">
+<link rel="canonical" href="https://radkecompany1-arch.github.io/radke-company/">
+<!-- link preview: these must be full web addresses -->
 <meta property="og:type" content="website">
-<meta property="og:image" content="logo.png">
+<meta property="og:site_name" content="Radke Company">
+<meta property="og:locale" content="en_AU">
+<meta property="og:url" content="https://radkecompany1-arch.github.io/radke-company/">
+<meta property="og:title" content="Radke Company — Mobile Car Detailing South Brisbane, Logan &amp; Ipswich">
+<meta property="og:description" content="We come to your home or work. Packages from $60. Request a quote online.">
+<meta property="og:image" content="https://radkecompany1-arch.github.io/radke-company/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Radke Company logo beside an engine bay before and after a clean">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://radkecompany1-arch.github.io/radke-company/og-image.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0f'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23cfa84f'%3ER%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="Site summary for AI assistants">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "AutoDetailing",
+  "@type": "AutomotiveBusiness",
   "name": "Radke Company",
+  "url": "https://radkecompany1-arch.github.io/radke-company/",
   "description": "Mobile car detailing across South Brisbane, Logan and Ipswich, Queensland.",
   "telephone": "+61477573182",
-  "areaServed": [{"@type": "City", "name": "Ipswich"}, {"@type": "City", "name": "Logan City"}, {"@type": "AdministrativeArea", "name": "South Brisbane"}],
-  "address": {"@type": "PostalAddress", "addressLocality": "Brisbane", "addressRegion": "QLD", "addressCountry": "AU"},
+  "priceRange": "$60-$150",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Ipswich"
+    },
+    {
+      "@type": "City",
+      "name": "Logan City"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "South Brisbane"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Brisbane",
+    "addressRegion": "QLD",
+    "addressCountry": "AU"
+  },
   "paymentAccepted": "PayID, Bank transfer",
-  "image": "logo.png"
+  "logo": "https://radkecompany1-arch.github.io/radke-company/logo.png",
+  "image": "https://radkecompany1-arch.github.io/radke-company/og-image.jpg",
+  "sameAs": [
+    "https://www.instagram.com/radke_company/"
+  ]
 }
 </script>
 <style>
+  @font-face{ font-family:Archivo; font-weight:100 900; font-stretch:62% 125%; font-display:swap; src:url(fonts/archivo.woff2) format('woff2'); }
+  @property --r{ syntax:'<length-percentage>'; inherits:true; initial-value:120px; }
   :root{
-    --ink:#0d0d0f; --panel:#141416; --panel-2:#1b1b1e; --line:#2c2a26; --line-soft:#201f1c;
-    --text:#f2eee5; --muted:#a8a193; --dim:#7a7468;
-    --gold:#cfa84f; --gold-hi:#ecd08a; --gold-lo:#8d6f2c;
-    --ok:#7fcf9a; --bad:#ff8a7a;
-    --display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-    --body:'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    color-scheme: dark;
+    /* every dark and grey is the logo's gold, turned down */
+    --black:#0b0905; --panel:#17130b; --raise:#231c10; --line:#43371f; --field:#8f7c55;
+    --text:#f8f1e0; --soft:#bfb194;
+    --gold:#f2b632; --gold-hi:#ffcd5c; --on-gold:#171003; --on-gold-soft:#463407;
+    --bad:#ff9d8a; --ok:#8fdca0; --ring:#fff;
+    color-scheme:dark;
   }
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; scroll-padding-top:76px; }
-  body{ margin:0; background:var(--ink); color:var(--text); font-family:var(--body); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; }
-  img{ max-width:100%; display:block; }
-  a{ color:inherit; }
-  h1,h2,h3{ font-family:var(--display); font-weight:600; line-height:1.08; margin:0; text-wrap:balance; }
-  p{ margin:0; }
-  :focus-visible{ outline:2px solid var(--gold-hi); outline-offset:3px; }
-  .wrap{ width:min(1120px, 100% - 40px); margin-inline:auto; }
-  .eyebrow{ font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); font-weight:600; }
-  .rule{ height:1px; border:0; margin:0; background:linear-gradient(90deg, transparent, var(--gold-lo) 20%, var(--gold) 50%, var(--gold-lo) 80%, transparent); opacity:.7; }
+  *{ box-sizing:border-box; min-width:0; }
+  html{ scroll-behavior:smooth; scroll-padding-top:72px; -webkit-text-size-adjust:100%; background:var(--black); }
+  body{ margin:0; background:var(--black); color:var(--text); font:400 18px/1.55 Archivo, 'Segoe UI', system-ui, sans-serif; overflow-x:clip; overflow-wrap:break-word; }
+  img{ display:block; max-width:100%; height:auto; }
+  /* wide, heavy lettering like the badge on a boot lid */
+  h1,h2,h3,.wide{ font-stretch:125%; font-weight:800; margin:0; line-height:1.05; letter-spacing:-.02em; text-wrap:balance; }
+  h1{ font-size:clamp(38px, 5.9vw, 92px); line-height:.98; letter-spacing:-.035em; }
+  h2{ font-size:clamp(32px, 4.7vw, 68px); }
+  h3{ font-size:21px; font-weight:700; letter-spacing:-.01em; line-height:1.2; }
+  p{ margin:0; } ul,ol,dl,dd{ margin:0; padding:0; list-style:none; } figure{ margin:0; }
+  a{ color:inherit; text-underline-offset:4px; }
+  [hidden]{ display:none !important; }
+  :focus-visible{ outline:3px solid var(--ring); outline-offset:3px; }
+  .wrap{ width:min(1280px, 100% - 48px); margin-inline:auto; }
+  .skip{ position:absolute; left:-999px; } .skip:focus{ left:12px; top:12px; z-index:50; background:#fff; color:#000; padding:12px 16px; }
+  .sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .lead{ color:var(--soft); margin-top:16px; max-width:34em; text-wrap:pretty; }
 
-  /* ---------- buttons ---------- */
-  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:48px; padding:0 24px; border-radius:2px; font:600 15px/1 var(--body); letter-spacing:.04em; text-decoration:none; cursor:pointer; border:1px solid var(--gold); transition:background .15s, color .15s, border-color .15s, transform .05s; }
-  .btn:active{ transform:translateY(1px); }
-  .btn--gold{ background:linear-gradient(180deg, var(--gold-hi), var(--gold)); color:#1a1305; border-color:var(--gold); }
-  .btn--gold:hover{ background:var(--gold-hi); }
-  .btn--line{ background:transparent; color:var(--gold-hi); }
-  .btn--line:hover{ background:rgba(207,168,79,.12); }
-  .btn svg{ flex:none; }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; min-height:60px; padding:0 30px; border:2px solid transparent; border-radius:3px; font:700 19px/1 Archivo, sans-serif; text-decoration:none; white-space:nowrap; cursor:pointer; }
+  .btn--main{ background:var(--gold); color:var(--on-gold); } .btn--main:hover{ background:var(--gold-hi); }
+  .btn--alt{ border-color:var(--field); color:var(--text); background:transparent; } .btn--alt:hover{ border-color:var(--gold); color:var(--gold-hi); }
 
-  /* ---------- header ---------- */
-  .top{ position:sticky; top:0; z-index:30; background:rgba(13,13,15,.86); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line-soft); }
-  .top .wrap{ display:flex; align-items:center; gap:24px; height:64px; }
-  .top__brand{ display:flex; align-items:center; text-decoration:none; }
-  .top__brand img{ height:40px; width:auto; }
-  .top nav{ margin-left:auto; display:flex; gap:26px; font-size:14px; }
-  .top nav a{ text-decoration:none; color:var(--muted); letter-spacing:.03em; }
-  .top nav a:hover{ color:var(--gold-hi); }
-  .top__call{ min-height:40px; padding:0 18px; font-size:14px; }
+  /* send button and tick */
+  .spin{ width:22px; height:22px; margin-right:10px; border:3px solid currentColor; border-right-color:transparent; border-radius:50%; animation:spin .8s linear infinite; display:none; }
+  [data-busy] .spin{ display:block; } [data-busy]{ cursor:wait; }
+  @keyframes spin{ to{ transform:rotate(1turn); } }
 
-  /* ---------- hero ---------- */
-  .hero{ position:relative; overflow:hidden; padding:clamp(48px, 9vw, 104px) 0 clamp(48px, 8vw, 88px); background:
-    radial-gradient(ellipse 700px 420px at 82% 38%, rgba(207,168,79,.16), transparent 70%),
-    radial-gradient(ellipse 900px 500px at 10% 0%, rgba(207,168,79,.06), transparent 70%), var(--ink); }
-  .hero__grid{ display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center; }
-  .hero h1{ font-size:clamp(44px, 7.4vw, 88px); font-weight:600; letter-spacing:-.01em; margin:18px 0 22px; }
-  .hero h1 em{ font-style:italic; color:var(--gold-hi); font-weight:500; }
-  .hero p.lead{ font-size:clamp(17px, 2.2vw, 20px); color:var(--muted); max-width:34em; }
-  .hero__btns{ display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
-  .hero__mark{ justify-self:center; width:min(100%, 440px); height:auto; filter:drop-shadow(0 20px 50px rgba(0,0,0,.6)); }
-  .facts{ margin-top:44px; display:flex; flex-wrap:wrap; gap:10px 30px; padding-top:22px; border-top:1px solid var(--line); font-size:13.5px; color:var(--muted); letter-spacing:.03em; }
-  .facts span{ display:inline-flex; align-items:center; gap:9px; }
-  .facts span::before{ content:""; width:5px; height:5px; background:var(--gold); transform:rotate(45deg); }
+  .top{ position:sticky; top:0; z-index:20; background:var(--black); }
+  .top .wrap{ display:flex; align-items:center; gap:34px; height:76px; }
+  .top img{ height:54px; width:auto; }
+  .top nav{ margin-left:auto; display:flex; gap:34px; font-weight:600; }
+  .top nav a{ text-decoration:none; padding:12px 0; white-space:nowrap; } .top nav a:hover{ color:var(--gold); }
+  .top .btn{ min-height:50px; padding:0 24px; font-size:18px; }
 
-  /* ---------- sections ---------- */
-  section{ padding:clamp(56px, 8vw, 104px) 0; }
-  .sec-head{ max-width:640px; margin-bottom:40px; }
-  .sec-head h2{ font-size:clamp(34px, 5vw, 54px); margin-top:12px; }
-  .sec-head p{ color:var(--muted); margin-top:14px; }
+  /* the inspection light */
+  .lamp{ --x:50%; --y:52%; --r:clamp(84px, 13vw, 180px); position:relative; overflow:hidden; cursor:none; touch-action:pan-y; user-select:none; -webkit-user-select:none; isolation:isolate; }
+  .lamp img{ width:100%; height:100%; object-fit:cover; pointer-events:none; }
+  .lamp .clean{ position:absolute; inset:0; clip-path:circle(var(--r) at var(--x) var(--y)); }
+  .lamp i{ position:absolute; left:var(--x); top:var(--y); width:calc(var(--r)*2); height:calc(var(--r)*2); translate:-50% -50%; border:4px solid var(--gold); border-radius:50%; box-shadow:0 0 0 1px rgba(11,9,5,.5), 0 0 60px 14px rgba(242,182,50,.5), inset 0 0 40px rgba(242,182,50,.22); pointer-events:none; }
+  .lamp.all .clean{ clip-path:none; } .lamp.all i{ display:none; } .lamp.all{ cursor:auto; }
 
-  /* packages: a menu, not a card grid */
-  .menu{ list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
-  .pkg{ display:grid; grid-template-columns:1fr auto auto; gap:8px 28px; align-items:center; padding:26px 4px; border-bottom:1px solid var(--line); }
-  .pkg h3{ font-size:clamp(24px, 3vw, 31px); display:flex; align-items:center; flex-wrap:wrap; gap:10px 12px; }
-  .pkg p{ color:var(--muted); margin-top:6px; max-width:44em; font-size:15px; }
-  .tag{ font:600 10.5px/1 var(--body); letter-spacing:.16em; text-transform:uppercase; color:#1a1305; background:var(--gold); padding:5px 8px; border-radius:2px; }
-  .pkg__price{ font-family:var(--display); font-size:clamp(40px, 5vw, 58px); font-weight:600; color:var(--gold-hi); line-height:1; font-variant-numeric:lining-nums tabular-nums; }
-  .pkg__price .cur{ font-size:.5em; vertical-align:.55em; margin-right:2px; color:var(--gold); }
-  .pkg__cta{ font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:600; color:var(--gold-hi); text-decoration:none; border:1px solid var(--gold-lo); padding:12px 18px; border-radius:2px; white-space:nowrap; }
-  .pkg__cta:hover{ background:rgba(207,168,79,.12); border-color:var(--gold); }
-  .size-note{ margin-top:22px; font-size:14px; color:var(--muted); display:flex; gap:10px; align-items:flex-start; }
-  .size-note b{ color:var(--text); font-weight:600; }
+  .hero{ position:relative; display:grid; align-items:center; min-height:min(820px, calc(100svh - 76px)); }
+  .hero .lamp{ position:absolute; inset:0 0 0 auto; width:62%; -webkit-mask-image:linear-gradient(90deg, transparent, rgba(0,0,0,.04) 6%, rgba(0,0,0,.16) 13%, rgba(0,0,0,.4) 22%, rgba(0,0,0,.72) 31%, rgba(0,0,0,.93) 40%, #000 48%); mask-image:linear-gradient(90deg, transparent, rgba(0,0,0,.04) 6%, rgba(0,0,0,.16) 13%, rgba(0,0,0,.4) 22%, rgba(0,0,0,.72) 31%, rgba(0,0,0,.93) 40%, #000 48%); }
+  .hero .lamp img{ object-position:50% 62%; }
+  .hero .wrap{ position:relative; pointer-events:none; padding-block:56px; } .hero .wrap > *{ pointer-events:auto; }
+  .hero__text{ width:min(100%, 50vw); max-width:680px; }
+  .hero h1 span{ display:block; } .hero .where{ display:block; margin-top:22px; font-size:clamp(19px, 1.7vw, 24px); font-weight:500; font-stretch:100%; letter-spacing:0; line-height:1.4; max-width:22em; }
+  .acts{ display:flex; flex-wrap:wrap; gap:12px; margin-top:34px; }
+  .flip{ display:inline-flex; align-items:center; min-height:48px; padding:0 18px; background:var(--black); color:var(--text); border:2px solid var(--gold); border-radius:3px; font:600 17px/1 Archivo, sans-serif; cursor:pointer; } .flip:hover{ background:var(--gold); color:var(--on-gold); }
+  .hero .flip{ position:absolute; right:24px; bottom:24px; }
 
-  .extras{ display:grid; grid-template-columns:1fr 1fr; gap:0 56px; list-style:none; margin:0; padding:0; }
-  .extras li{ display:flex; justify-content:space-between; gap:16px; padding:16px 0; border-bottom:1px solid var(--line-soft); }
-  .extras strong{ display:block; font-weight:600; font-size:16px; }
-  .extras span{ display:block; color:var(--dim); font-size:13.5px; margin-top:2px; }
-  .extras b{ font-family:var(--display); font-size:24px; color:var(--gold-hi); font-weight:600; white-space:nowrap; line-height:1.2; text-align:right; }
-  .extras small{ display:block; font:500 11px/1.2 var(--body); color:var(--dim); letter-spacing:.06em; text-transform:uppercase; }
+  section{ padding:clamp(64px, 8vw, 120px) 0; }
 
-  .alt{ background:var(--panel); border-block:1px solid var(--line-soft); }
+  /* prices: the one big gold field */
+  .prices{ background:var(--gold); color:var(--on-gold); --ring:#000; }
+  .prices__head{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:24px 48px; margin-bottom:34px; }
+  .size{ display:grid; gap:8px; } .size p{ font-weight:600; }
+  .size div{ display:flex; border:2px solid var(--on-gold); border-radius:3px; }
+  .size button{ min-height:52px; padding:0 22px; border:0; background:none; color:var(--on-gold); font:700 18px/1 Archivo, sans-serif; cursor:pointer; } .size button + button{ border-left:2px solid var(--on-gold); }
+  .size [aria-pressed=true]{ background:var(--on-gold); color:var(--gold); } .size button:not([aria-pressed=true]):hover{ background:var(--gold-hi); }
+  .rows{ border-top:3px solid var(--on-gold); }
+  .rows li{ border-bottom:2px solid var(--on-gold); }
+  .rowbtn{ display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:6px 32px; width:calc(100% + 48px); margin-inline:-24px; padding:20px 24px; border:0; background:none; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+  .rowbtn b{ display:block; font-size:clamp(21px, 2.5vw, 34px); line-height:1.12; } .rowbtn > span > span{ color:var(--on-gold-soft); } .rowbtn > span > span{ display:block; margin-top:4px; }
+  .rowbtn strong{ font-size:clamp(32px, 5.2vw, 76px); line-height:1; letter-spacing:-.04em; font-variant-numeric:tabular-nums; }
+  .rowbtn:hover, .rowbtn:focus-visible{ background:var(--on-gold); color:var(--gold); } .rowbtn:hover > span > span, .rowbtn:focus-visible > span > span{ color:var(--text); }
+  .more{ margin-top:26px; } .more summary{ display:inline-flex; align-items:center; gap:16px; min-height:56px; padding:0 22px; border:2px solid var(--on-gold); border-radius:3px; font-weight:700; font-size:19px; cursor:pointer; list-style:none; } .more summary:hover{ background:var(--gold-hi); }
+  .more summary::-webkit-details-marker{ display:none; } .more summary::after{ content:""; width:10px; height:10px; border:solid currentColor; border-width:0 3px 3px 0; rotate:45deg; translate:0 -3px; } .more[open] summary::after{ rotate:225deg; translate:0 3px; }
+  .extras{ columns:2; column-gap:72px; margin-top:20px; } .extras li{ display:flex; justify-content:space-between; gap:20px; padding:12px 0; border-bottom:1px solid #b98718; break-inside:avoid; }
+  .extras strong{ display:block; font-weight:700; } .extras span{ display:block; color:var(--on-gold-soft); font-size:17px; line-height:1.4; } .extras b{ font-weight:700; flex:none; text-align:right; } .extras small{ display:block; font-weight:500; font-size:16px; }
+  .prices .note{ margin-top:22px; color:var(--on-gold-soft); font-weight:500; }
 
-  /* how it works — an actual sequence */
-  .steps{ display:grid; grid-template-columns:repeat(3, 1fr); gap:0; list-style:none; margin:0; padding:0; counter-reset:s; }
-  .steps li{ counter-increment:s; padding:0 32px 0 0; position:relative; }
-  .steps li + li{ padding-left:32px; border-left:1px solid var(--line); }
-  .steps li::before{ content:counter(s); font-family:var(--display); font-size:64px; line-height:1; color:var(--gold); display:block; margin-bottom:10px; font-style:italic; }
-  .steps h3{ font-size:26px; margin-bottom:8px; }
-  .steps p{ color:var(--muted); font-size:15px; }
+  /* work */
+  .work__head{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:16px 48px; margin-bottom:40px; }
+  .ig{ display:inline-flex; align-items:center; gap:12px; min-height:48px; font-weight:600; } .ig svg{ color:var(--gold); } .ig:hover{ color:var(--gold-hi); }
+  .works{ display:grid; grid-template-columns:1fr 1fr; gap:44px 28px; }
+  .works .lamp{ aspect-ratio:4/5; --r:clamp(70px, 9vw, 125px); } 
+  .under{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px 20px; margin-top:14px; font-weight:600; font-size:19px; }
+  .camry{ grid-column:1 / -1; } .camry > div:first-child{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; } .shot{ width:100%; aspect-ratio:3/4; object-fit:cover; }
 
-  /* gallery */
-  .ba-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 262px)); justify-content:start; gap:22px; }
-  .shot{ aspect-ratio:3/4; overflow:hidden; border:1px solid var(--line); background:var(--panel-2); }
-  .shot img{ width:100%; height:100%; object-fit:cover; }
-  .ba{ position:relative; aspect-ratio:4/3; overflow:hidden; border:1px solid var(--line); background:var(--panel-2); user-select:none; touch-action:pan-y; }
-  .ba--portrait{ aspect-ratio:3/4; }
-  .ba img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-  .ba .after{ clip-path:inset(0 0 0 50%); }
-  .ba input[type=range]{ position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; margin:0; }
-  .ba .handle{ position:absolute; top:0; bottom:0; left:50%; width:2px; background:var(--gold-hi); pointer-events:none; }
-  .ba .handle::after{ content:"↔"; position:absolute; top:50%; left:50%; translate:-50% -50%; width:38px; height:38px; border-radius:50%; background:var(--gold); color:#1a1305; display:grid; place-items:center; font-weight:700; }
-  .ba .lbl{ position:absolute; bottom:10px; font:600 10.5px/1 var(--body); letter-spacing:.16em; text-transform:uppercase; background:rgba(0,0,0,.65); padding:6px 8px; border-radius:2px; pointer-events:none; }
-  .ba .lbl--b{ left:10px; } .ba .lbl--a{ right:10px; color:var(--gold-hi); }
-  .ba-cap{ margin-top:8px; font-size:14px; color:var(--muted); }
-  .ph{ aspect-ratio:4/3; border:1px dashed var(--gold-lo); display:grid; place-items:center; text-align:center; color:var(--dim); font-size:13.5px; padding:20px; background:
-    repeating-linear-gradient(135deg, rgba(207,168,79,.04) 0 14px, transparent 14px 28px); }
-  .ph strong{ display:block; font-family:var(--display); font-size:22px; color:var(--muted); font-weight:600; margin-bottom:4px; }
+  /* booking */
+  .book{ background:var(--panel); }
+  .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:44px; counter-reset:s; }
+  .steps li{ counter-increment:s; padding-top:26px; border-top:4px solid var(--gold); } .steps li::before{ content:counter(s); display:block; font:800 72px/.9 Archivo; font-stretch:125%; color:var(--gold); margin-bottom:18px; }
+  .steps p, .qa dd{ color:var(--soft); margin-top:8px; }
+  .qa{ display:grid; grid-template-columns:1fr 1fr; gap:36px 72px; margin-top:72px; } .qa dt{ font-weight:700; font-size:21px; line-height:1.25; }
+  .review{ display:flex; flex-wrap:wrap; gap:20px 48px; align-items:center; justify-content:space-between; margin-top:72px; padding:34px; background:var(--raise); border-radius:3px; } .review p{ color:var(--soft); margin-top:6px; }
+  blockquote{ margin:36px 0 0; font-size:22px; } blockquote p{ text-indent:-.45em; } blockquote footer{ color:var(--soft); margin-top:6px; font-size:18px; }
 
-  /* recent jobs */
-  .job{ border-top:1px solid var(--line); padding-top:26px; }
-  .job + .job{ margin-top:56px; }
-  .job__head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 18px; margin-bottom:20px; }
-  .job__head h3{ font-size:clamp(26px, 3.4vw, 34px); }
-  .job__head p{ color:var(--muted); font-size:15px; }
-  .job__photos{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
-  .job__photos .shot{ aspect-ratio:3/4; }
-  .job__photos figcaption{ margin-top:8px; font-size:13px; color:var(--dim); letter-spacing:.04em; }
-
-  /* reviews */
-  .quotes{ display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:26px; }
-  blockquote{ margin:0; padding:26px 26px 22px; background:var(--panel); border:1px solid var(--line); border-top:2px solid var(--gold); }
-  blockquote p{ font-family:var(--display); font-size:22px; line-height:1.3; }
-  blockquote footer{ margin-top:16px; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); }
-  .review-cta{ padding:34px; border:1px solid var(--line); background:var(--panel); display:flex; flex-wrap:wrap; gap:18px 30px; align-items:center; justify-content:space-between; }
-  .review-cta h3{ font-size:30px; } .review-cta p{ color:var(--muted); margin-top:6px; max-width:36em; }
-
-  /* faq */
-  .faq{ max-width:780px; border-top:1px solid var(--line); }
-  details{ border-bottom:1px solid var(--line); }
-  summary{ list-style:none; cursor:pointer; padding:22px 4px; font-family:var(--display); font-size:25px; font-weight:600; display:flex; justify-content:space-between; gap:20px; align-items:center; }
-  summary::-webkit-details-marker{ display:none; }
-  summary::after{ content:"+"; font-family:var(--body); font-size:26px; color:var(--gold); font-weight:400; transition:rotate .2s; }
-  details[open] summary::after{ rotate:45deg; }
-  details p{ padding:0 4px 24px; color:var(--muted); max-width:42em; }
-
-  /* quote form */
-  .quote{ display:grid; grid-template-columns:.8fr 1.2fr; gap:56px; align-items:start; }
-  .quote__side h2{ font-size:clamp(36px, 5vw, 56px); margin:12px 0 16px; }
-  .quote__side p{ color:var(--muted); }
-  .contact-list{ list-style:none; margin:28px 0 0; padding:0; display:grid; gap:12px; }
-  .contact-list a{ display:flex; align-items:center; gap:14px; text-decoration:none; padding:16px 18px; border:1px solid var(--line); background:var(--panel); transition:border-color .15s; }
-  .contact-list a:hover{ border-color:var(--gold); }
-  .contact-list small{ display:block; color:var(--dim); font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
-  .contact-list strong{ font-size:18px; font-weight:600; }
-  .contact-list svg{ color:var(--gold); flex:none; }
-
-  form{ background:var(--panel); border:1px solid var(--line); padding:clamp(22px, 4vw, 38px); display:grid; gap:18px; }
-  .row{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
-  label.f{ display:grid; gap:7px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600; }
-  label.f input, label.f select, label.f textarea{ width:100%; font:400 16px var(--body); letter-spacing:0; text-transform:none; color:var(--text); background:var(--ink); border:1px solid var(--line); border-radius:2px; padding:13px 14px; min-height:48px; }
-  label.f textarea{ min-height:96px; resize:vertical; }
-  label.f input:focus, label.f select:focus, label.f textarea:focus{ outline:none; border-color:var(--gold); }
-  label.f input::placeholder, label.f textarea::placeholder{ color:var(--dim); }
-  fieldset{ border:0; margin:0; padding:0; }
-  legend{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600; padding:0; margin-bottom:10px; }
-  .chks{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  .chk{ display:flex; align-items:center; gap:10px; padding:11px 12px; border:1px solid var(--line); background:var(--ink); cursor:pointer; font-size:14.5px; }
-  .chk:has(input:checked){ border-color:var(--gold); background:rgba(207,168,79,.08); }
-  .chk input{ accent-color:var(--gold); width:18px; height:18px; flex:none; }
-  .chk span{ flex:1; } .chk i{ font-style:normal; color:var(--gold-hi); font-size:13px; white-space:nowrap; }
-  .est{ display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:18px 20px; border:1px solid var(--gold-lo); background:rgba(207,168,79,.06); }
-  .est span{ font-size:13px; color:var(--muted); letter-spacing:.04em; }
-  .est b{ font-family:var(--display); font-size:40px; color:var(--gold-hi); font-weight:600; line-height:1; }
-  .fine{ font-size:13px; color:var(--dim); }
-  .msg{ padding:16px 18px; border:1px solid; font-size:15px; }
-  .msg--ok{ border-color:#2f6a46; background:rgba(127,207,154,.08); color:var(--ok); }
-  .msg--bad{ border-color:#7a3a30; background:rgba(255,138,122,.08); color:var(--bad); }
+  /* quote: the questions, and a job docket that fills in beside them */
+  .quote__head{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:14px 48px; margin-bottom:38px; }
+  .talk a{ display:inline-block; padding:10px 0; font-weight:600; margin-right:26px; } .talk a:hover{ color:var(--gold-hi); }
+  form{ display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:28px; align-items:start; }
+  .panel{ background:var(--panel); border-radius:3px; }
+  .prog{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding:28px 32px 0; } .prog li{ border-top:6px solid var(--line); padding-top:10px; font-size:17px; color:var(--soft); } .prog li.on{ border-color:var(--gold); } .prog [aria-current]{ color:var(--text); font-weight:700; }
+  .step{ padding:28px 32px 32px; } .step > h3{ font-size:clamp(25px, 2.5vw, 34px); font-weight:800; margin-bottom:18px; outline:0; }
+  .label{ display:block; font-weight:600; margin:28px 0 10px; } .label i, .f i{ font-style:normal; font-weight:400; color:var(--soft); }
+  .opts{ display:grid; gap:10px; } .opts--3{ grid-template-columns:repeat(3,1fr); } .opts--2{ grid-template-columns:1fr 1fr; }
+  .opt{ display:flex; align-items:center; gap:14px; min-height:66px; padding:11px 18px; background:var(--raise); border:2px solid var(--line); border-radius:3px; cursor:pointer; line-height:1.3; }
+  .opt:hover{ border-color:var(--field); } .opt:has(:checked){ background:var(--gold); border-color:var(--gold); color:var(--on-gold); } .opt:has(:checked) small{ color:var(--on-gold-soft); }
+  .opt:has(:focus-visible){ outline:3px solid var(--ring); outline-offset:3px; }
+  .opt input{ appearance:none; -webkit-appearance:none; width:24px; height:24px; margin:0; flex:none; background:var(--black); border:2px solid var(--field); border-radius:3px; } .opt input[type=radio]{ border-radius:50%; }
+  .opt input:checked{ background:var(--on-gold); border-color:var(--on-gold); } .opt input[type=radio]:checked{ box-shadow:inset 0 0 0 5px var(--on-gold); background:var(--gold); }
+  .opt input[type=checkbox]:checked{ background:var(--on-gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f2b632' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l5 5 9-10'/%3E%3C/svg%3E") center/18px no-repeat; } .opt input:focus-visible{ outline:0; }
+  .opt span{ flex:1; font-weight:600; } .opt small{ display:block; font-weight:400; font-size:16px; color:var(--soft); margin-top:2px; } .opt b{ font-weight:700; white-space:nowrap; text-align:right; }
+  .link{ min-height:48px; padding:0; margin-top:6px; background:none; border:0; font:600 18px/1.2 Archivo, sans-serif; color:var(--gold); text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
+  .hint{ color:var(--soft); font-size:17px; margin-top:12px; } .first{ margin:-8px 0 18px; }
+  .row{ display:grid; grid-template-columns:1fr 1fr; gap:20px 16px; margin-top:24px; } .step > h3 + .row{ margin-top:0; } .full{ grid-column:1 / -1; }
+  .f > span{ display:block; font-weight:600; margin-bottom:7px; }
+  .f input, .f textarea{ width:100%; min-height:58px; padding:14px 16px; font:400 18px/1.4 Archivo, sans-serif; color:var(--text); background:var(--black); border:2px solid var(--field); border-radius:3px; } .f :focus-visible{ outline-offset:0; }
+  .f textarea{ min-height:100px; resize:vertical; display:block; } .f [aria-invalid=true]{ border-color:var(--bad); }
+  .err{ color:var(--bad); font-size:17px; font-weight:600; margin-top:6px; } .err:empty{ display:none; }
+  .docket{ position:sticky; top:104px; background:var(--gold); color:var(--on-gold); --n:12px; padding:30px 26px 34px; filter:drop-shadow(0 18px 40px rgba(242,182,50,.16));
+    -webkit-mask:conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50%/calc(2*var(--n)) 100%; mask:conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50%/calc(2*var(--n)) 100%; }
+  .docket h3{ font-weight:800; font-size:24px; padding-bottom:14px; border-bottom:3px solid var(--on-gold); } .docket li{ display:flex; justify-content:space-between; gap:16px; padding:10px 0; border-bottom:1px solid #b98718; line-height:1.35; } .docket li b{ font-weight:700; white-space:nowrap; }
+  .docket .tot{ display:flex; justify-content:space-between; align-items:end; margin-top:20px; font-weight:600; } .docket .hint{ color:var(--on-gold-soft); }
+  .est{ font-weight:800; font-stretch:125%; letter-spacing:-.03em; line-height:1; display:flex; } .docket .est{ font-size:46px; }
+  .est i{ font-style:normal; display:inline-block; } .est i.roll{ animation:roll .22s ease-out; } @keyframes roll{ from{ transform:translateY(45%); filter:blur(3px); opacity:.2; } }
+  .go{ position:sticky; bottom:0; display:flex; justify-content:flex-end; align-items:center; gap:12px; padding:18px 32px; background:var(--panel); border-top:1px solid var(--line); }
+  .sum{ display:none; margin-right:auto; line-height:1.25; font-size:16px; color:var(--soft); } .sum .est{ font-size:28px; color:var(--gold); }
+  .msg{ margin:0 32px 22px; padding:14px 16px; color:var(--bad); background:#2c1510; border-left:4px solid; }
+  .done{ background:var(--gold); color:var(--on-gold); padding:clamp(40px, 6vw, 84px); border-radius:3px; --ring:#000; } .done h3{ font-size:clamp(32px, 4.4vw, 60px); font-weight:800; margin:26px 0 12px; outline:0; } .done .btn{ margin-top:30px; background:var(--on-gold); color:var(--gold); }
+  .done svg{ width:96px; height:96px; border-radius:50%; animation:pulse .6s .3s ease-out; } .done path{ stroke-dasharray:1; animation:tick .4s ease-out; }
+  @keyframes tick{ from{ stroke-dashoffset:1; } } @keyframes pulse{ from{ box-shadow:0 0 0 0 rgba(23,16,3,.5); } to{ box-shadow:0 0 0 22px rgba(23,16,3,0); } }
   .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
 
-  footer.site{ border-top:1px solid var(--line); padding:44px 0 110px; color:var(--muted); font-size:14px; }
-  footer.site .wrap{ display:flex; flex-wrap:wrap; gap:20px 48px; justify-content:space-between; align-items:center; }
-  footer.site img{ height:54px; width:auto; }
-  footer.site a{ color:var(--gold-hi); }
-
-  /* mobile action bar */
+  .foot{ padding:44px 0; border-top:1px solid var(--line); color:var(--soft); }
+  .foot .wrap{ display:flex; flex-wrap:wrap; gap:22px 56px; align-items:center; justify-content:space-between; } .foot img{ height:72px; width:auto; }
+  .foot a{ color:var(--text); display:inline-block; padding:11px 0; margin-right:24px; } .foot a:hover{ color:var(--gold); }
   .bar{ display:none; }
 
-  @media (max-width: 860px){
-    .top nav{ display:none; }
-    .top__call{ margin-left:auto; }
-    .hero__grid{ grid-template-columns:1fr; gap:34px; }
-    .hero__mark{ order:-1; width:min(54%, 200px); height:auto; justify-self:start; }
-    .pkg{ grid-template-columns:1fr auto; }
-    .pkg__cta{ grid-column:1 / -1; justify-self:start; }
-    .extras{ grid-template-columns:1fr; }
-    .steps{ grid-template-columns:1fr; gap:34px; }
-    .steps li, .steps li + li{ padding:0; border:0; }
-    .quote{ grid-template-columns:1fr; gap:34px; }
-    .row, .chks{ grid-template-columns:1fr; }
-    .bar{ display:grid; grid-template-columns:1fr 1fr 1.3fr; position:fixed; left:0; right:0; bottom:0; z-index:40; background:rgba(13,13,15,.96); border-top:1px solid var(--gold-lo); padding:10px 12px calc(10px + env(safe-area-inset-bottom)); gap:8px; }
-    .bar .btn{ min-height:46px; padding:0 8px; font-size:14px; }
+  @media (max-width:960px){
+    form{ grid-template-columns:minmax(0,1fr); } .docket{ display:none; } form[data-step="2"] .docket{ display:block; position:static; } .sum{ display:block; }
+    .steps{ grid-template-columns:1fr; } .steps li{ display:grid; grid-template-columns:64px 1fr; } .steps li::before{ font-size:52px; margin:0; } .steps div{ grid-column:2; } .extras{ columns:1; }
   }
-  @media (max-width: 640px){ .ba-grid{ grid-template-columns:1fr; } .job__photos{ grid-template-columns:1fr; } .job__photos .shot{ aspect-ratio:4/5; } }
-  @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } *{ transition:none !important; } }
+  @media (max-width:760px){
+    .wrap{ width:calc(100% - 36px); } html{ scroll-padding-top:64px; }
+    .top .wrap{ height:66px; gap:18px; } .top img{ height:46px; } .top nav{ gap:20px; font-size:17px; } .top .btn{ display:none; }
+    .hero{ display:block; min-height:0; } .hero .lamp{ position:relative; width:100%; height:46svh; min-height:270px; -webkit-mask-image:none; mask-image:none; --r:clamp(70px, 23vw, 110px); }
+    .hero .wrap{ padding-block:26px 56px; position:static; } .hero__text{ width:100%; } .hero .where{ margin-top:14px; font-size:18px; } .acts{ margin-top:22px; } .acts .btn{ flex:1; padding:0 10px; font-size:18px; }
+    .hero .flip{ right:18px; bottom:auto; top:calc(max(46svh, 270px) - 66px); z-index:2; }
+    .size, .size div{ width:100%; } .size button{ flex:1; padding:0 6px; font-size:17px; }
+    .rowbtn{ width:calc(100% + 36px); margin-inline:-18px; padding:18px; gap:6px 16px; }
+    .works{ grid-template-columns:1fr; gap:36px; } .works .lamp{ aspect-ratio:1/1; --r:clamp(64px, 20vw, 100px); }
+    .qa{ grid-template-columns:1fr; gap:26px; margin-top:52px; } .review{ margin-top:52px; padding:26px 20px; } .review .btn{ width:100%; }
+    .prog{ padding:20px 18px 0; } .step{ padding:22px 18px 26px; } .go{ padding:12px; gap:8px; } .sum .est{ font-size:25px; font-stretch:88%; } .go .btn{ padding:0 13px; min-height:54px; font-size:18px; } .msg{ margin-inline:18px; }
+    .row, .opts--2{ grid-template-columns:1fr; } .opts--3 .opt{ flex-direction:column; align-items:flex-start; gap:8px; padding:12px; }
+    .foot{ padding-bottom:calc(112px + env(safe-area-inset-bottom)); }
+    .bar{ display:grid; grid-template-columns:1fr 1.7fr; gap:10px; position:fixed; inset:auto 0 0; z-index:20; background:var(--black); border-top:1px solid var(--line); padding:9px 14px calc(9px + env(safe-area-inset-bottom)); } .bar .btn{ min-height:54px; }
+  }
+  @media (max-width:379px){ .top nav{ gap:16px; } .top nav a:last-child{ display:none; } }
+  @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } *, *::before, *::after{ animation:none !important; } }
+  /* policy pages */
 </style>
 </head>
 <body>
 
-<header class="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top" id="top">
   <div class="wrap">
-    <a class="top__brand" href="#top" aria-label="Radke Company — home"><img src="logo.png" alt="Radke Company" width="88" height="40"></a>
+    <a href="#top" aria-label="Radke Company, home"><img src="logo-small.png" alt="Radke Company" width="119" height="54"></a>
     <nav aria-label="Main">
-      <a href="#packages">Packages</a>
-      <a href="#how">How it works</a>
-      <a href="#gallery">Before &amp; after</a>
-      <a href="#jobs">Recent jobs</a>
-      <a href="#faq">FAQ</a>
+      <a href="#prices">Prices</a>
+      <a href="#work">Our work</a>
+      <a href="#booking">Booking</a>
     </nav>
-    <a class="btn btn--line top__call" href="tel:+61477573182">Call 0477 573 182</a>
+    <a class="btn btn--main" href="#quote">Get a quote</a>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
   <div class="hero">
-    <div class="wrap hero__grid">
-      <div>
-        <p class="eyebrow">Mobile detailing · South Brisbane, Logan &amp; Ipswich</p>
-        <h1>Showroom clean, <em>at your driveway.</em></h1>
-        <p class="lead">Interior, exterior, or both. We come to you across South Brisbane, Logan, Ipswich and surrounds, so you get your car back looking its best without losing a day. See the prices below and request a quote in a minute.</p>
-        <div class="hero__btns">
-          <a class="btn btn--gold" href="#quote">Get a quote</a>
-          <a class="btn btn--line" href="#packages">See packages &amp; prices</a>
-        </div>
-        <div class="facts">
-          <span>We come to you</span>
-          <span>Interior, exterior or both</span>
-          <span>Pay by PayID</span>
+    <!-- main photo pair: the first photo is before, the second is after -->
+    <div class="lamp" id="hero-lamp"><img fetchpriority="high" src="photos/engine-before.jpg" alt="Dusty Mazda engine bay before cleaning" width="1400" height="1867"><img class="clean" fetchpriority="high" src="photos/engine-after.jpg" alt="The same engine bay after cleaning" width="1400" height="1867"><i></i></div>
+    <div class="wrap">
+      <div class="hero__text">
+        <h1><span>Dirty car?</span> <span>We come to you.</span> <span class="where">Mobile car detailing in South Brisbane, Logan and Ipswich</span></h1>
+        <div class="acts">
+          <a class="btn btn--main" href="#quote">Get a quote</a>
+          <a class="btn btn--alt" href="tel:+61477573182">Call 0477 573 182</a>
         </div>
       </div>
-      <img class="hero__mark" src="logo.png" alt="Radke Company" width="800" height="363">
     </div>
+    <button type="button" class="flip" aria-pressed="false">Show it all clean</button>
   </div>
-  <hr class="rule">
 
-  <section id="packages">
+  <section class="prices" id="prices">
     <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Packages</p>
-        <h2>Pick your detail</h2>
-        <p>Prices are for an average-sized vehicle. Choose a package, add anything extra your car needs, and we'll confirm an exact quote.</p>
+      <div class="prices__head">
+        <h2>Pick your clean</h2>
+        <div class="size"><p id="size-l">Your vehicle size</p>
+          <div role="group" aria-labelledby="size-l">
+            <button type="button" data-size="small" aria-pressed="false">Small</button>
+            <button type="button" data-size="average" aria-pressed="true">Average</button>
+            <button type="button" data-size="large" aria-pressed="false">Large</button>
+          </div></div>
       </div>
-      <ul class="menu">
-<li class="pkg" id="pkg-simple-combo">
-          <div class="pkg__main"><h3>Simple interior and exterior <span class="tag">Best value</span></h3><p>Wash outside, vacuum and wipe inside. Best value if you want both done together.</p></div>
-          <div class="pkg__price"><span class="cur">$</span>95</div>
-          <a class="pkg__cta" href="#quote" data-pick="SIMPLE-COMBO">Choose</a>
-        </li>
-<li class="pkg" id="pkg-int-simple">
-          <div class="pkg__main"><h3>Simple interior </h3><p>Vacuum cabin and boot, wipe surfaces and interior glass.</p></div>
-          <div class="pkg__price"><span class="cur">$</span>60</div>
-          <a class="pkg__cta" href="#quote" data-pick="INT-SIMPLE">Choose</a>
-        </li>
-<li class="pkg" id="pkg-ext-simple">
-          <div class="pkg__main"><h3>Simple exterior </h3><p>Hand wash, wheel dressing, underbody rinse, dry and exterior glass.</p></div>
-          <div class="pkg__price"><span class="cur">$</span>65</div>
-          <a class="pkg__cta" href="#quote" data-pick="EXT-SIMPLE">Choose</a>
-        </li>
-<li class="pkg" id="pkg-int-prem-fabric">
-          <div class="pkg__main"><h3>Premium interior — fabric seats </h3><p>Full interior plus carpet extraction and fabric seat extraction.</p></div>
-          <div class="pkg__price"><span class="cur">$</span>150</div>
-          <a class="pkg__cta" href="#quote" data-pick="INT-PREM-FABRIC">Choose</a>
-        </li>
-<li class="pkg" id="pkg-int-prem-leather">
-          <div class="pkg__main"><h3>Premium interior — leather seats </h3><p>Full interior plus carpet extraction and leather clean and condition.</p></div>
-          <div class="pkg__price"><span class="cur">$</span>130</div>
-          <a class="pkg__cta" href="#quote" data-pick="INT-PREM-LEATHER">Choose</a>
-        </li>
+      <ul class="rows">
+        <li><button type="button" class="rowbtn" data-pick="SIMPLE-COMBO"><span><b class="wide">Simple interior and exterior</b><span>Wash outside, vacuum and wipe inside.</span></span><strong class="wide">$95</strong></button></li>
+          <li><button type="button" class="rowbtn" data-pick="INT-SIMPLE"><span><b class="wide">Simple interior</b><span>Vacuum cabin and boot, wipe surfaces and interior glass.</span></span><strong class="wide">$60</strong></button></li>
+          <li><button type="button" class="rowbtn" data-pick="EXT-SIMPLE"><span><b class="wide">Simple exterior</b><span>Hand wash, wheel dressing, underbody rinse, dry and exterior glass.</span></span><strong class="wide">$65</strong></button></li>
+          <li><button type="button" class="rowbtn" data-pick="INT-PREM-FABRIC"><span><b class="wide">Premium interior (fabric seats)</b><span>Full interior plus carpet extraction and fabric seat extraction.</span></span><strong class="wide">$150</strong></button></li>
+          <li><button type="button" class="rowbtn" data-pick="INT-PREM-LEATHER"><span><b class="wide">Premium interior (leather seats)</b><span>Full interior plus carpet extraction and leather clean and condition.</span></span><strong class="wide">$130</strong></button></li>
       </ul>
-      <p class="size-note"><span aria-hidden="true">◆</span><span><b>Vehicle size:</b> small cars are 5% less, large vehicles (big SUVs, vans, utes) are 5% more.</span></p>
-    </div>
-  </section>
-
-  <section class="alt" id="extras">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Add-ons</p>
-        <h2>Anything extra your car needs</h2>
-        <p>Add these to any package. Not sure what you need? Mention it in your request and we'll advise.</p>
-      </div>
-      <ul class="extras">
+      <details class="more" id="extras">
+        <summary>See all 11 add-ons</summary>
+        <ul class="extras">
 <li><div><strong>Underbody detail</strong><span>Deeper clean underneath the vehicle.</span></div><b>$30</b></li>
 <li><div><strong>Excessive pet hair</strong><span>Extra time for heavy embedded pet hair.</span></div><b>$40</b></li>
 <li><div><strong>Excessive mess</strong><span>Heavy dirt, spills or buildup beyond a standard interior.</span></div><b>$50</b></li>
 <li><div><strong>Stain removal</strong><span>Targeted treatment for a marked spot.</span></div><b>$25<small>per area</small></b></li>
-<li><div><strong>Single area carpet extraction</strong><span>One carpet zone — e.g. driver&#x27;s side.</span></div><b>$25<small>per area</small></b></li>
+<li><div><strong>Single area carpet extraction</strong><span>One carpet zone, such as the driver's side.</span></div><b>$25<small>per area</small></b></li>
 <li><div><strong>Odour removal</strong><span>Odour treatment after the interior is cleaned.</span></div><b>$45</b></li>
 <li><div><strong>Garbage disposal</strong><span>Removal of a large amount of rubbish from the vehicle.</span></div><b>$25</b></li>
 <li><div><strong>Engine bay</strong><span>Safe clean of the engine bay.</span></div><b>$15</b></li>
 <li><div><strong>Filthy boot / cargo</strong><span>Extra clean of a dirty boot, tray or cargo area.</span></div><b>$25</b></li>
 <li><div><strong>Leather seat protection</strong><span>Protective treatment applied after a leather clean and condition.</span></div><b>$60</b></li>
 <li><div><strong>Extra dirty carpet</strong><span>Additional charge for carpet that&#x27;s heavily soiled.</span></div><b>$15</b></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">How it works</p>
-        <h2>Simple from start to finish</h2>
-      </div>
-      <ol class="steps">
-        <li><h3>Send your request</h3><p>Tell us about your car and what you'd like done. Use the quote form, or just call or text.</p></li>
-        <li><h3>We confirm your quote</h3><p>You get a clear quote with the price and a date that suits you. Quotes stay valid for 14 days.</p></li>
-        <li><h3>We come to you</h3><p>We detail your car at your place. Pay afterwards by PayID and we'll send your receipt.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="alt" id="gallery">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Our work</p>
-        <h2>Before &amp; after</h2>
-        <p>Drag the handle across each photo to see the difference.</p>
-      </div>
-      <div class="ba-grid" id="gallery-grid"></div>
-    </div>
-  </section>
-
-  <section id="jobs">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Recent jobs</p>
-        <h2>Fresh off the driveway</h2>
-        <p>Photos from jobs we've finished recently.</p>
-      </div>
-      <div id="jobs-box"></div>
-    </div>
-  </section>
-
-  <section id="reviews">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Reviews</p>
-        <h2>What customers say</h2>
-      </div>
-      <div id="reviews-box"></div>
-    </div>
-  </section>
-
-  <section class="alt" id="faq">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Good to know</p>
-        <h2>Questions, answered</h2>
-      </div>
-      <div class="faq">
-        <details><summary>Where do you work?</summary><p>We're a mobile service covering South Brisbane, Logan, Ipswich and surrounding areas. We come to you — at home or work. Not sure if you're in range? Put your suburb in the quote form, or call or text, and we'll confirm.</p></details>
-        <details><summary>How is the price worked out?</summary><p>Each package has a set price for an average-sized vehicle. Small cars are 5% less and large vehicles are 5% more. Add-ons like pet hair removal or stain treatment are priced separately, so you only pay for what your car needs.</p></details>
-        <details><summary>How do I book?</summary><p>Fill in the quote form below, or call or text 0477 573 182. We'll reply with your quote and suggest a day and time.</p></details>
-        <details><summary>How long is a quote valid for?</summary><p>14 days. If it has expired by the time you're ready, just let us know and we'll refresh it.</p></details>
-        <details><summary>How do I pay?</summary><p>By PayID to 0477573182 after the job, or by bank transfer. We'll send you an invoice and a receipt once it's paid.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section id="quote">
-    <div class="wrap quote">
-      <div class="quote__side">
-        <p class="eyebrow">Request a quote</p>
-        <h2>Tell us about your car</h2>
-        <p>Pick a package, see an estimate straight away, and send it through. We'll get back to you to confirm the details and a day that works.</p>
-        <ul class="contact-list">
-          <li><a href="tel:+61477573182"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><small>Call</small><strong>0477 573 182</strong></span></a></li>
-          <li><a href="sms:+61477573182"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><small>Text</small><strong>Message us</strong></span></a></li>
         </ul>
-      </div>
+      </details>
+      <p class="note">Small cars are 5% less. Large vehicles (big SUVs, vans, utes) are 5% more. Add-on prices are for an average-sized vehicle.</p>
+    </div>
+  </section>
 
+  <section id="work">
+    <div class="wrap">
+      <div class="work__head">
+        <div><h2>Under the light</h2><p class="lead">Move the light over each photo to see the same spot after we cleaned it.</p></div>
+        <a class="ig" href="https://www.instagram.com/radke_company/" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="16.9" cy="7.1" r=".6" fill="currentColor"/></svg> See more on Instagram</a>
+      </div>
+      <!-- before and after pairs: copy a whole <figure> to add one. First photo is before, second is after -->
+      <div class="works">
+        <figure><div class="lamp" style="--x:42%;--y:66%"><img src="photos/suv-before.jpg" alt="Black SUV with dirt and water marks along the doors" width="1300" height="1733" loading="lazy"><img class="clean" src="photos/suv-after.jpg" alt="The same SUV after an exterior wash" width="1300" height="1733" loading="lazy"><i></i></div><figcaption class="under">Exterior wash on an SUV <button type="button" class="flip" aria-pressed="false">Show it all clean</button></figcaption></figure>
+        <figure><div class="lamp" style="--x:70%;--y:60%"><img src="photos/ute-rear-seat-1.jpg" alt="Ute rear seat with rubbish in the seat pocket and a dirty floor" width="1300" height="1733" loading="lazy"><img class="clean" src="photos/ute-rear-seat-2.jpg" alt="The same rear seat, cleared and cleaned" width="1300" height="1733" loading="lazy"><i></i></div><figcaption class="under">Rear seat detail in a ute <button type="button" class="flip" aria-pressed="false">Show it all clean</button></figcaption></figure>
+        <figure class="camry"><div><img class="shot" src="photos/camry-1.jpg" alt="Toyota Camry parked on the street" width="1100" height="1467" loading="lazy"><img class="shot" src="photos/camry-2.jpg" alt="Clean front seat, dashboard and carpet in the Camry" width="1100" height="1466" loading="lazy"><img class="shot" src="photos/camry-3.jpg" alt="Clean rear seat and carpet in the Camry" width="1100" height="1466" loading="lazy"></div><figcaption class="under">Interior detail on a Toyota Camry</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="booking">
+    <div class="wrap">
+      <h2>How booking works</h2>
+      <ol class="steps">
+        <li><div><h3>Send your request</h3><p>Three short steps, and you see an estimate as you go.</p></div></li>
+        <li><div><h3>We confirm your quote</h3><p>You get an exact price and a day that suits you.</p></div></li>
+        <li><div><h3>We come to you</h3><p>We detail your car at your home or work.</p></div></li>
+      </ol>
+      <dl class="qa">
+        <div><dt>Where do you work?</dt><dd>South Brisbane, Logan, Ipswich and surrounding areas. Not sure if you're in range? Put your suburb in the quote and we'll confirm.</dd></div>
+        <div><dt>How do I pay?</dt><dd>By PayID to 0477573182 after the job, or by bank transfer. We send an invoice, then a receipt once it's paid.</dd></div>
+        <div><dt>What if I need to cancel?</dt><dd>It's free until we arrive on site. Once we're on site, a fee of 35% of your quoted price applies. <a href="refunds.html">Read the policy</a></dd></div>
+        <div><dt>How long is a quote valid?</dt><dd>14 days. If it has expired, let us know and we'll refresh it.</dd></div>
+      </dl>
+      <div class="review" id="reviews">
+        <div><h3>Already had a detail with us?</h3><p>A Google review helps other local drivers find us.</p></div>
+        <a class="btn btn--alt" href="https://g.page/r/CcFv259Yv8XIEAI/review" target="_blank" rel="noopener">Leave a Google review</a>
+      </div>
+      <!-- real reviews you have permission to show: copy this out of the comment
+      <blockquote><p>“Review text here.”</p><footer>Name, suburb</footer></blockquote> -->
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap">
+      <div class="quote__head">
+        <div><h2>Get a quote</h2><p class="lead">Nothing is booked until we've confirmed the exact price with you.</p></div>
+        <p class="talk"><a href="tel:+61477573182">Call 0477 573 182</a><a href="sms:+61477573182">Send a text</a></p>
+      </div>
       <form id="quote-form" novalidate>
-        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-        <div class="row">
-          <label class="f">Your name<input name="name" type="text" autocomplete="name" required placeholder="Jane Smith"></label>
-          <label class="f">Mobile<input name="phone" type="tel" autocomplete="tel" required placeholder="04xx xxx xxx"></label>
-        </div>
-        <div class="row">
-          <label class="f">Email (optional)<input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
-          <label class="f">Suburb<input name="suburb" type="text" autocomplete="address-level2" required placeholder="e.g. Springfield Lakes"></label>
-        </div>
-        <div class="row">
-          <label class="f">Vehicle<input name="vehicle" type="text" required placeholder="e.g. 2019 Subaru Impreza"></label>
-          <label class="f">Vehicle size
-            <select name="size" id="f-size">
-              <option value="small">Small (5% less)</option>
-              <option value="average" selected>Average</option>
-              <option value="large">Large (5% more)</option>
-            </select>
-          </label>
-        </div>
-        <label class="f">Package
-          <select name="package" id="f-package" required>
-<option value="SIMPLE-COMBO">Simple interior and exterior — $95</option>
-<option value="INT-SIMPLE">Simple interior — $60</option>
-<option value="EXT-SIMPLE">Simple exterior — $65</option>
-<option value="INT-PREM-FABRIC">Premium interior — fabric seats — $150</option>
-<option value="INT-PREM-LEATHER">Premium interior — leather seats — $130</option>
-          </select>
-        </label>
-        <fieldset>
-          <legend>Add-ons (optional)</legend>
-          <div class="chks" id="f-extras">
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-UNDERBODY"><span>Underbody detail</span><i>$30</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-PETHAIR"><span>Excessive pet hair</span><i>$40</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-MESS"><span>Excessive mess</span><i>$50</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-STAIN"><span>Stain removal</span><i>$25 /area</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-CARPET"><span>Single area carpet extraction</span><i>$25 /area</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-ODOUR"><span>Odour removal</span><i>$45</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-GARBAGE"><span>Garbage disposal</span><i>$25</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-ENGINEBAY"><span>Engine bay</span><i>$15</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-BOOT"><span>Filthy boot / cargo</span><i>$25</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-LEATHERPROTECT"><span>Leather seat protection</span><i>$60</i></label>
-<label class="chk"><input type="checkbox" name="extra" value="EXTRA-DIRTYCARPET"><span>Extra dirty carpet</span><i>$15</i></label>
+        <div class="panel">
+          <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <ol class="prog"><li>Your clean</li><li>Your car</li><li>Your details</li></ol>
+
+          <div class="step">
+            <h3 tabindex="-1">What needs cleaning?</h3>
+            <p class="hint first">Prices shown are for an average-sized car. You pick your size next.</p>
+            <div class="opts" role="radiogroup" aria-label="What needs cleaning?">
+              <label class="opt"><input type="radio" name="clean" value="both" checked><span>Inside and outside<small>Wash outside, vacuum and wipe inside</small></span><b>$95</b></label>
+              <label class="opt"><input type="radio" name="clean" value="inside"><span>Inside only<small>Simple or premium interior</small></span><b>from $60</b></label>
+              <label class="opt"><input type="radio" name="clean" value="outside"><span>Outside only<small>Hand wash, wheels, underbody rinse and glass</small></span><b>$65</b></label>
+            </div>
+            <div id="levels" hidden>
+              <span class="label" id="l-level">How deep a clean?</span>
+              <div class="opts" role="radiogroup" aria-labelledby="l-level">
+                <label class="opt"><input type="radio" name="level" value="INT-SIMPLE" checked><span>Simple<small>Vacuum, surfaces and interior glass</small></span><b>$60</b></label>
+                <label class="opt"><input type="radio" name="level" value="INT-PREM-FABRIC"><span>Premium, fabric seats<small>Adds carpet and fabric seat extraction</small></span><b>$150</b></label>
+                <label class="opt"><input type="radio" name="level" value="INT-PREM-LEATHER"><span>Premium, leather seats<small>Adds carpet extraction, leather clean and condition</small></span><b>$130</b></label>
+              </div>
+              <p class="hint">Want a premium interior and the outside done too? Tell us in the notes at the end.</p>
+            </div>
+            <span class="label" id="l-adds">Anything extra? <i>(optional)</i></span>
+            <div class="opts opts--2" id="adds" role="group" aria-labelledby="l-adds">
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-UNDERBODY"><span>Underbody detail</span><b>$30</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-PETHAIR"><span>Excessive pet hair</span><b>$40</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-MESS"><span>Excessive mess</span><b>$50</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-STAIN"><span>Stain removal</span><b>$25 per area</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-CARPET"><span>Single area carpet extraction</span><b>$25 per area</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-ODOUR"><span>Odour removal</span><b>$45</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-GARBAGE"><span>Garbage disposal</span><b>$25</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-ENGINEBAY"><span>Engine bay</span><b>$15</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-BOOT"><span>Filthy boot / cargo</span><b>$25</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-LEATHERPROTECT"><span>Leather seat protection</span><b>$60</b></label>
+            <label class="opt"><input type="checkbox" name="extra" value="EXTRA-DIRTYCARPET"><span>Extra dirty carpet</span><b>$15</b></label>
+            </div>
+            <button type="button" class="link" id="more-adds" aria-expanded="false">Show all 11 add-ons</button>
           </div>
-        </fieldset>
-        <label class="f">Preferred day (optional)<input name="date" type="date" id="f-date"></label>
-        <label class="f">Anything else we should know? (optional)<textarea name="notes" placeholder="Pet hair, stains, access to the car, best time of day…"></textarea></label>
-        <div class="est"><span>Estimated price<br><small id="est-note" style="color:var(--dim)"></small></span><b id="est">$95</b></div>
-        <p class="fine">This is an estimate — we'll confirm your exact quote before anything is booked.</p>
-        <button class="btn btn--gold" type="submit" id="send-btn">Send quote request</button>
-        <div id="form-msg" role="status" aria-live="polite"></div>
+
+          <div class="step" hidden>
+            <h3 tabindex="-1">Tell us about your car</h3>
+            <span class="label" id="l-size" style="margin-top:0">Vehicle size</span>
+            <div class="opts opts--3" role="radiogroup" aria-labelledby="l-size">
+              <label class="opt"><input type="radio" name="size" value="small"><span>Small<small>Small cars</small></span></label>
+              <label class="opt"><input type="radio" name="size" value="average" checked><span>Average<small>Most cars</small></span></label>
+              <label class="opt"><input type="radio" name="size" value="large"><span>Large<small>Big SUV, van, ute</small></span></label>
+            </div>
+            <div class="row">
+              <label class="f"><span>Make and model</span><input id="q-vehicle" name="vehicle" type="text" required aria-describedby="e-vehicle"><div class="err" id="e-vehicle"></div></label>
+              <label class="f"><span>Your suburb</span><input id="q-suburb" name="suburb" type="text" autocomplete="address-level2" required aria-describedby="e-suburb"><div class="err" id="e-suburb"></div></label>
+            </div>
+          </div>
+
+          <div class="step" hidden>
+            <h3 tabindex="-1">How do we reach you?</h3>
+            <div class="row">
+              <label class="f"><span>Name</span><input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><div class="err" id="e-name"></div></label>
+              <label class="f"><span>Mobile</span><input id="q-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone"><div class="err" id="e-phone"></div></label>
+              <label class="f"><span>Email <i>(optional)</i></span><input id="q-email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><div class="err" id="e-email"></div></label>
+              <label class="f"><span>Preferred day <i>(optional)</i></span><input id="f-date" name="date" type="date"></label>
+              <label class="f full"><span>Notes <i>(optional)</i></span><textarea id="q-notes" name="notes"></textarea></label>
+            </div>
+            <p class="hint">Cancel free any time before we arrive. Once we're on site, a fee of 35% of your quoted price applies. <a href="refunds.html">Cancellation policy</a></p>
+            <p class="hint">We only use your details to reply and arrange your detail. <a href="privacy.html">Privacy</a></p>
+          </div>
+          <div id="form-msg" role="alert"></div>
+          <div class="go">
+            <p class="sum">Estimate<strong class="est" aria-hidden="true"></strong></p>
+            <button type="button" class="btn btn--alt" id="back-btn" hidden>Back</button>
+            <button type="submit" class="btn btn--main" id="send-btn"><i class="spin"></i><span>Next</span></button>
+          </div>
+        </div>
+        <aside class="docket" aria-label="Your estimate">
+          <h3 class="wide">Your job</h3>
+          <ul id="est-lines"></ul>
+          <p class="tot">Estimate <strong class="est" id="est" aria-hidden="true"></strong></p>
+          <span class="sr" id="est-say" aria-live="polite"></span>
+          <p class="hint">We confirm the exact price first.</p>
+        </aside>
       </form>
+      <div class="done" id="done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.4 3.4L17 9" pathLength="1"/></svg>
+          <h3 tabindex="-1">Quote request sent</h3>
+          <p id="done-text">We'll be in touch to confirm your price and a day.</p>
+          <button type="button" class="btn btn--alt" id="again">Send another request</button>
+        </div>
     </div>
   </section>
 </main>
 
-<footer class="site">
+<footer class="foot">
   <div class="wrap">
-    <img src="logo.png" alt="Radke Company" width="119" height="54">
-    <div>
-      <div>Radke Company · Mobile car detailing · South Brisbane, Logan &amp; Ipswich QLD</div>
-      <div>ABN 28 799 804 357 · <a href="tel:+61477573182">0477 573 182</a></div>
-    </div>
+    <img src="logo-small.png" alt="Radke Company" width="159" height="72">
+    <p>Mobile car detailing in South Brisbane, Logan and Ipswich<br>ABN 28 799 804 357</p>
+    <p><a href="tel:+61477573182">0477 573 182</a><a href="https://www.instagram.com/radke_company/" target="_blank" rel="noopener">Instagram</a><a href="terms.html">Terms</a><a href="refunds.html">Cancellations and refunds</a><a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 
-<div class="bar" aria-label="Contact">
-  <a class="btn btn--line" href="tel:+61477573182">Call</a>
-  <a class="btn btn--line" href="sms:+61477573182">Text</a>
-  <a class="btn btn--gold" href="#quote">Get a quote</a>
+<div class="bar" id="bar">
+  <a class="btn btn--alt" href="tel:+61477573182">Call</a>
+  <a class="btn btn--main" href="#quote">Get a quote</a>
 </div>
 
 <script>
 /* =====================  EDIT THESE  =====================
-   FORM_ENDPOINT : paste your free Formspree form URL (see README.md) so quote
-                   requests arrive in your email. Leave "" and the form will
-                   open a pre-filled text message to your phone instead.
-   GALLERY       : add before/after photo pairs (files in the "photos" folder).
-   REVIEWS       : add real customer reviews you have permission to show.
-   GOOGLE_REVIEW_URL : your Google review link (shown when REVIEWS is empty).  */
+   FORM_ENDPOINT : your free Formspree form URL. Leave "" and the form opens a
+                   pre-filled text message to your phone instead.
+   Photos and reviews are in the HTML above: search "before and after pairs". */
 var FORM_ENDPOINT = "https://formspree.io/f/xnpvqgyk";
-var GALLERY = [
-  { before:"photos/engine-before.jpg", after:"photos/engine-after.jpg", caption:"Engine bay clean", portrait:true },
-  { before:"photos/suv-before.jpg", after:"photos/suv-after.jpg", caption:"Exterior wash", portrait:true },
-  { before:"photos/ute-rear-seat-1.jpg", after:"photos/ute-rear-seat-2.jpg", caption:"Rear seat detail", portrait:true },
-  /* Before/after slider pair: { before:"photos/civic-before.jpg", after:"photos/civic-after.jpg", caption:"Honda Civic — premium interior" }, */
-];
-var REVIEWS = [
-  /* { text:"Car looks brand new. Easy from start to finish.", name:"Jane S., Springfield Lakes" }, */
-];
-var JOBS = [
-  { title:"Toyota Camry", note:"Interior detail", photos:[
-    { src:"photos/camry-1.jpg", caption:"The car", pos:"50% 30%" },
-    { src:"photos/camry-2.jpg", caption:"Front seat and carpet", pos:"50% 50%" },
-    { src:"photos/camry-3.jpg", caption:"Rear seat and carpet", pos:"50% 50%" }
-  ] }
-];
-var GOOGLE_REVIEW_URL = "";
 var SMS_NUMBER = "+61477573182";
 /* ====================================================== */
 
-var CATALOG = {"SIMPLE-COMBO": {"name": "Simple interior and exterior", "price": 95}, "INT-SIMPLE": {"name": "Simple interior", "price": 60}, "EXT-SIMPLE": {"name": "Simple exterior", "price": 65}, "INT-PREM-FABRIC": {"name": "Premium interior \u2014 fabric seats", "price": 150}, "INT-PREM-LEATHER": {"name": "Premium interior \u2014 leather seats", "price": 130}, "EXTRA-UNDERBODY": {"name": "Underbody detail", "price": 30}, "EXTRA-PETHAIR": {"name": "Excessive pet hair", "price": 40}, "EXTRA-MESS": {"name": "Excessive mess", "price": 50}, "EXTRA-STAIN": {"name": "Stain removal", "price": 25}, "EXTRA-CARPET": {"name": "Single area carpet extraction", "price": 25}, "EXTRA-ODOUR": {"name": "Odour removal", "price": 45}, "EXTRA-GARBAGE": {"name": "Garbage disposal", "price": 25}, "EXTRA-ENGINEBAY": {"name": "Engine bay", "price": 15}, "EXTRA-BOOT": {"name": "Filthy boot / cargo", "price": 25}, "EXTRA-LEATHERPROTECT": {"name": "Leather seat protection", "price": 60}, "EXTRA-DIRTYCARPET": {"name": "Extra dirty carpet", "price": 15}};
+var CATALOG = {"SIMPLE-COMBO": {"name": "Simple interior and exterior", "price": 95}, "INT-SIMPLE": {"name": "Simple interior", "price": 60}, "EXT-SIMPLE": {"name": "Simple exterior", "price": 65}, "INT-PREM-FABRIC": {"name": "Premium interior (fabric seats)", "price": 150}, "INT-PREM-LEATHER": {"name": "Premium interior (leather seats)", "price": 130}, "EXTRA-UNDERBODY": {"name": "Underbody detail", "price": 30}, "EXTRA-PETHAIR": {"name": "Excessive pet hair", "price": 40}, "EXTRA-MESS": {"name": "Excessive mess", "price": 50}, "EXTRA-STAIN": {"name": "Stain removal", "price": 25}, "EXTRA-CARPET": {"name": "Single area carpet extraction", "price": 25}, "EXTRA-ODOUR": {"name": "Odour removal", "price": 45}, "EXTRA-GARBAGE": {"name": "Garbage disposal", "price": 25}, "EXTRA-ENGINEBAY": {"name": "Engine bay", "price": 15}, "EXTRA-BOOT": {"name": "Filthy boot / cargo", "price": 25}, "EXTRA-LEATHERPROTECT": {"name": "Leather seat protection", "price": 60}, "EXTRA-DIRTYCARPET": {"name": "Extra dirty carpet", "price": 15}};
 var SIZE_ADJ = { small:-0.05, average:0, large:0.05 };
-function money(n){ return "$" + (Math.round(n*100)/100).toFixed(n % 1 ? 2 : 0); }
+function $(id){ return document.getElementById(id); }
+function money(n){ n = Math.round(n*100 + 1e-6)/100; return "$" + n.toFixed(n % 1 ? 2 : 0); }
 function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
 
-/* ---- gallery ---- */
-(function(){
-  var grid = document.getElementById("gallery-grid");
-  if(GALLERY.length){
-    grid.innerHTML = GALLERY.map(function(g, i){
-      if(g.photo){
-        return '<figure style="margin:0"><div class="shot"><img src="'+esc(g.photo)+'" alt="'+esc(g.caption||"Recent detailing work")+'" loading="lazy"></div>'+
-          (g.caption?'<figcaption class="ba-cap">'+esc(g.caption)+'</figcaption>':'')+'</figure>';
-      }
-      return '<figure style="margin:0"><div class="ba'+(g.portrait?' ba--portrait':'')+'" data-i="'+i+'">'+
-        '<img src="'+esc(g.before)+'" alt="Before: '+esc(g.caption||"")+'" loading="lazy">'+
-        '<img class="after" src="'+esc(g.after)+'" alt="After: '+esc(g.caption||"")+'" loading="lazy">'+
-        '<span class="lbl lbl--b">Before</span><span class="lbl lbl--a">After</span>'+
-        '<div class="handle"></div>'+
-        '<input type="range" min="0" max="100" value="50" aria-label="Compare before and after">'+
-        '</div>'+(g.caption?'<figcaption class="ba-cap">'+esc(g.caption)+'</figcaption>':'')+'</figure>';
-    }).join("");
-    grid.querySelectorAll(".ba").forEach(function(box){
-      var range = box.querySelector("input"), after = box.querySelector(".after"), handle = box.querySelector(".handle");
-      range.addEventListener("input", function(){ after.style.clipPath = "inset(0 0 0 "+range.value+"%)"; handle.style.left = range.value+"%"; });
-    });
-  } else {
-    grid.innerHTML = [1,2,3].map(function(){
-      return '<div class="ph"><div><strong>Photo coming soon</strong>Shots from recent jobs will appear here.</div></div>';
-    }).join("");
-  }
-})();
 
-/* ---- recent jobs ---- */
-(function(){
-  var sec = document.getElementById("jobs");
-  if(!JOBS.length){ sec.style.display = "none"; return; }
-  document.getElementById("jobs-box").innerHTML = JOBS.map(function(j){
-    return '<article class="job"><div class="job__head"><h3>'+esc(j.title)+'</h3>'+(j.note?'<p>'+esc(j.note)+'</p>':'')+'</div><div class="job__photos">'+
-      j.photos.map(function(ph){
-        return '<figure style="margin:0"><div class="shot"><img src="'+esc(ph.src)+'" alt="'+esc(j.title+(ph.caption?" — "+ph.caption:""))+'" loading="lazy" style="object-position:'+esc(ph.pos||"50% 50%")+'"></div>'+(ph.caption?'<figcaption>'+esc(ph.caption)+'</figcaption>':'')+'</figure>';
-      }).join("")+'</div></article>';
-  }).join("");
-})();
-
-/* ---- reviews ---- */
-(function(){
-  var box = document.getElementById("reviews-box");
-  if(REVIEWS.length){
-    box.innerHTML = '<div class="quotes">'+REVIEWS.map(function(r){
-      return '<blockquote><p>“'+esc(r.text)+'”</p><footer>'+esc(r.name)+'</footer></blockquote>';
-    }).join("")+'</div>';
-  } else {
-    box.innerHTML = '<div class="review-cta"><div><h3>Had a detail with us?</h3><p>Your feedback helps other local drivers find us — and helps us keep improving.</p></div>'+
-      (GOOGLE_REVIEW_URL ? '<a class="btn btn--gold" href="'+esc(GOOGLE_REVIEW_URL)+'" target="_blank" rel="noopener">Leave a Google review</a>' : '<a class="btn btn--gold" href="#quote">Book your detail</a>')+'</div>';
-  }
-})();
+var form = $("quote-form"), steps = document.querySelectorAll(".step"), marks = document.querySelectorAll(".prog li"), step = 0;
 
 /* ---- estimate ---- */
-var form = document.getElementById("quote-form");
+var PER_AREA = ["EXTRA-STAIN", "EXTRA-CARPET"];
+function pack(){ return { both:"SIMPLE-COMBO", outside:"EXT-SIMPLE" }[form.clean.value] || form.level.value; }
+function extras(){ return [].map.call(form.querySelectorAll('[name="extra"]:checked'), function(c){ return c.value; }); }
+function rollTo(text){                                    /* only the digits that change move */
+  var was = $("est").textContent;
+  if(was === text) return;
+  var html = text.split("").map(function(ch, i){
+    return '<i'+(was && ch !== was[i - text.length + was.length] ? ' class="roll"' : '')+'>'+ch+'</i>';
+  }).join("");
+  document.querySelectorAll(".est").forEach(function(e){ e.innerHTML = html; });
+  $("est-say").textContent = text;
+}
 function estimate(){
-  var pkg = CATALOG[form.package.value];
-  var sum = pkg ? pkg.price : 0;
-  form.querySelectorAll('input[name="extra"]:checked').forEach(function(c){ sum += CATALOG[c.value].price; });
-  var adj = SIZE_ADJ[form.size.value] || 0;
-  var total = sum * (1 + adj);
-  document.getElementById("est").textContent = money(total);
-  document.getElementById("est-note").textContent = adj ? (adj < 0 ? "includes 5% small-vehicle discount" : "includes 5% large-vehicle adjustment") : "average-sized vehicle";
-  return total;
+  var ids = [pack()].concat(extras());
+  var sum = ids.reduce(function(t, id){ return t + CATALOG[id].price; }, 0);
+  var adj = SIZE_ADJ[form.size.value] || 0, total = sum * (1 + adj);
+  var lines = ids.map(function(id){ return [CATALOG[id].name + (PER_AREA.indexOf(id) >= 0 ? " (1 area)" : ""), money(CATALOG[id].price)]; });
+  if(adj) lines.push(adj < 0 ? ["Small vehicle, 5% less", "−"+money(sum - total)] : ["Large vehicle, 5% more", "+"+money(total - sum)]);
+  $("est-lines").innerHTML = lines.map(function(l){ return "<li><span>"+esc(l[0])+"</span><b>"+l[1]+"</b></li>"; }).join("");
+  rollTo(money(total));
+  /* the price list follows the same vehicle size */
+  document.querySelectorAll(".rowbtn").forEach(function(b){ b.querySelector("strong").textContent = money(CATALOG[b.getAttribute("data-pick")].price * (1 + adj)); });
+  document.querySelectorAll("[data-size]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-size") === form.size.value); });
 }
-form.addEventListener("input", estimate);
-form.addEventListener("change", estimate);
-estimate();
 
-/* "Choose" buttons preselect the package */
-document.querySelectorAll("[data-pick]").forEach(function(a){
-  a.addEventListener("click", function(){ form.package.value = a.getAttribute("data-pick"); estimate(); });
+/* ---- fewer choices first: the add-ons that suit the clean, then the rest on request ---- */
+var FIRST = {
+  both:["EXTRA-PETHAIR","EXTRA-STAIN","EXTRA-UNDERBODY","EXTRA-ENGINEBAY"],
+  inside:["EXTRA-PETHAIR","EXTRA-STAIN","EXTRA-ODOUR","EXTRA-MESS"],
+  outside:["EXTRA-UNDERBODY","EXTRA-ENGINEBAY"]
+}, allAdds = false, adds = [].slice.call($("adds").children);
+function layout(){
+  var first = FIRST[form.clean.value];
+  function id(l){ return l.querySelector("input").value; }
+  function rank(l){ var r = first.indexOf(id(l)); return r < 0 ? 99 : r; }
+  var focus = document.activeElement;
+  adds.slice().sort(function(a, b){ return rank(a) - rank(b); }).forEach(function(l){
+    $("adds").appendChild(l);
+    l.hidden = !allAdds && rank(l) === 99 && !l.querySelector("input").checked;
+  });
+  if(focus && focus !== document.activeElement) focus.focus({preventScroll:true});
+  $("levels").hidden = form.clean.value !== "inside";
+  $("more-adds").textContent = allAdds ? "Show fewer add-ons" : "Show all "+adds.length+" add-ons";
+  $("more-adds").setAttribute("aria-expanded", allAdds);
+}
+$("more-adds").addEventListener("click", function(){ allAdds = !allAdds; layout(); });
+form.addEventListener("change", function(ev){ if(ev.target.name === "clean") layout(); estimate(); });
+layout(); estimate();
+
+/* ---- steps ---- */
+function show(n, focus){
+  step = n; form.setAttribute("data-step", n);
+  [].forEach.call(steps, function(s, i){ s.hidden = i !== n; });
+  [].forEach.call(marks, function(m, i){ m.className = i <= n ? "on" : ""; if(i === n) m.setAttribute("aria-current", "step"); else m.removeAttribute("aria-current"); });
+  $("back-btn").hidden = n === 0; $("form-msg").innerHTML = "";
+  $("send-btn").querySelector("span").textContent = n === 2 ? "Send request" : "Next";
+  if(focus){ steps[n].querySelector("h3").focus({preventScroll:true}); if(form.getBoundingClientRect().top < 0) form.scrollIntoView(); }
+}
+$("back-btn").addEventListener("click", function(){ show(step - 1, true); });
+show(0);
+
+/* price list: pick a size, then a clean, and the quote starts with both filled in */
+document.querySelectorAll("[data-size]").forEach(function(b){
+  b.addEventListener("click", function(){ form.size.value = b.getAttribute("data-size"); estimate(); });
 });
-var dateEl = document.getElementById("f-date");
-(function(){ var d = new Date(); dateEl.min = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); })();
+document.querySelectorAll(".rowbtn").forEach(function(b){
+  b.addEventListener("click", function(){
+    var id = b.getAttribute("data-pick"), clean = { "SIMPLE-COMBO":"both", "EXT-SIMPLE":"outside" }[id] || "inside";
+    form.clean.value = clean; if(clean === "inside") form.level.value = id;
+    layout(); estimate(); again(); show(0);
+    $("quote").scrollIntoView(); form.querySelector('[name="clean"]:checked').focus({preventScroll:true});
+  });
+});
 
-/* ---- submit ---- */
-function summaryText(){
-  var extras = [].map.call(form.querySelectorAll('input[name="extra"]:checked'), function(c){ return CATALOG[c.value].name; });
-  var lines = [
-    "Quote request — Radke Company",
-    "Name: "+form.name.value.trim(),
-    "Mobile: "+form.phone.value.trim(),
-    form.email.value.trim() ? "Email: "+form.email.value.trim() : "",
-    "Suburb: "+form.suburb.value.trim(),
-    "Vehicle: "+form.vehicle.value.trim()+" ("+form.size.value+")",
-    "Package: "+CATALOG[form.package.value].name,
-    extras.length ? "Add-ons: "+extras.join(", ") : "",
-    form.date.value ? "Preferred day: "+form.date.value : "",
-    form.notes.value.trim() ? "Notes: "+form.notes.value.trim() : "",
-    "Estimate: "+document.getElementById("est").textContent
-  ];
-  return lines.filter(Boolean).join("\n");
-}
-function showMsg(kind, text){
-  var m = document.getElementById("form-msg");
-  m.innerHTML = '<div class="msg msg--'+kind+'">'+esc(text)+'</div>';
-  m.scrollIntoView({block:"nearest", behavior:"smooth"});
-}
-form.addEventListener("submit", function(ev){
-  ev.preventDefault();
-  if(form._gotcha && form._gotcha.value) return;          /* spam trap */
-  var missing = ["name","phone","suburb","vehicle"].filter(function(k){ return !form[k].value.trim(); });
-  if(missing.length){ showMsg("bad", "Please fill in your name, mobile, suburb and vehicle."); form[missing[0]].focus(); return; }
-  var text = summaryText();
-  var btn = document.getElementById("send-btn");
-  if(FORM_ENDPOINT){
-    btn.disabled = true; btn.textContent = "Sending…";
-    var extras = [].map.call(form.querySelectorAll('input[name="extra"]:checked'), function(c){ return CATALOG[c.value].name; }).join(", ");
-    fetch(FORM_ENDPOINT, {
-      method:"POST", headers:{ "Accept":"application/json", "Content-Type":"application/json" },
-      body: JSON.stringify({
-        name:form.name.value.trim(), phone:form.phone.value.trim(), email:form.email.value.trim(),
-        suburb:form.suburb.value.trim(), vehicle:form.vehicle.value.trim(), size:form.size.value,
-        package:CATALOG[form.package.value].name, addons:extras, preferred_day:form.date.value,
-        notes:form.notes.value.trim(), estimate:document.getElementById("est").textContent, message:text
-      })
-    }).then(function(r){
-      if(!r.ok) throw new Error("bad status");
-      form.reset(); estimate();
-      showMsg("ok", "Thanks! Your request is in. We'll be in touch shortly to confirm your quote.");
-    }).catch(function(){
-      showMsg("bad", "Sorry, that didn't send. Please call or text "+"0477 573 182"+" and we'll sort it out.");
-    }).then(function(){ btn.disabled = false; btn.textContent = "Send quote request"; });
-  } else {
-    /* no form service set up yet: hand the request to the customer's messaging app */
-    window.location.href = "sms:"+SMS_NUMBER+"?&body="+encodeURIComponent(text);
-    showMsg("ok", "Your messaging app should open with your request filled in — just press send. If it doesn't, call or text 0477 573 182.");
+/* ---- the inspection light: move it over a photo to see the clean version ---- */
+document.querySelectorAll(".lamp").forEach(function(l){
+  var btn = (l.closest("figure") || l.parentNode).querySelector(".flip"), touched = false;
+  function at(x, y){ l.style.setProperty("--x", x+"%"); l.style.setProperty("--y", y+"%"); }
+  function move(e){ var r = l.getBoundingClientRect(); touched = true; at((e.clientX-r.left)/r.width*100, (e.clientY-r.top)/r.height*100); }
+  l.addEventListener("pointermove", move); l.addEventListener("pointerdown", move);
+  btn.addEventListener("click", function(){
+    var on = l.classList.toggle("all"); touched = true;
+    btn.setAttribute("aria-pressed", on); btn.textContent = on ? "Back to the light" : "Show it all clean";
+  });
+  /* the top photo sweeps once, under 5 seconds, so people can see that it moves */
+  if(l.id === "hero-lamp" && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var t0;
+    requestAnimationFrame(function go(t){
+      if(touched) return;
+      t0 = t0 || t; var k = Math.min((t-t0)/4200, 1), e = k < .5 ? 2*k*k : 1-Math.pow(-2*k+2, 2)/2, a = e*Math.PI*2;
+      at(50 + 26*Math.sin(a), 52 - 24*Math.sin(a*2)/1.6);
+      if(k < 1) requestAnimationFrame(go);
+    });
   }
 });
+(function(){ var d = new Date(); $("f-date").min = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); })();
+/* the phone bar steps aside while the quote is on screen */
+if("IntersectionObserver" in window) new IntersectionObserver(function(e){ $("bar").hidden = e[0].isIntersecting; }, {rootMargin:"0px 0px -30% 0px"}).observe($("quote"));
+
+/* ---- checking the details ---- */
+var RULES = {
+  name:function(v){ return v ? "" : "Enter your name"; },
+  phone:function(v){ return v.replace(/\D/g, "").length >= 8 ? "" : "Enter a phone number we can reach you on"; },
+  suburb:function(v){ return v ? "" : "Enter your suburb"; },
+  vehicle:function(v){ return v ? "" : "Enter your car's make and model"; },
+  email:function(v){ return !v || /^\S+@\S+\.\S+$/.test(v) ? "" : "Check your email, like name@example.com"; }
+};
+function check(k){
+  var el = form.elements[k], e = RULES[k](el.value.trim());
+  $("e-"+k).textContent = e;
+  if(e) el.setAttribute("aria-invalid", "true"); else el.removeAttribute("aria-invalid");
+  return !e;
+}
+Object.keys(RULES).forEach(function(k){
+  form.elements[k].addEventListener("input", function(){ if(this.hasAttribute("aria-invalid")) check(k); });
+});
+
+/* ---- submit ---- */
+var NEEDS = [[], ["vehicle","suburb"], ["name","phone","email"]];
+function val(k){ return form.elements[k].value.trim(); }
+function addNames(){ return extras().map(function(id){ return CATALOG[id].name; }).join(", "); }
+function summaryText(){
+  return [
+    "Quote request, Radke Company", "Name: "+val("name"), "Mobile: "+val("phone"),
+    val("email") && "Email: "+val("email"), "Suburb: "+val("suburb"),
+    "Vehicle: "+val("vehicle")+" ("+form.size.value+")", "Package: "+CATALOG[pack()].name,
+    addNames() && "Add-ons: "+addNames(), val("date") && "Preferred day: "+val("date"),
+    val("notes") && "Notes: "+val("notes"), "Estimate: "+$("est").textContent
+  ].filter(Boolean).join("\n");
+}
+function fail(text){ $("form-msg").innerHTML = '<p class="msg">'+esc(text)+'</p>'; }
+function busy(on){
+  var b = $("send-btn"); b.disabled = on; $("back-btn").disabled = on;
+  if(on) b.setAttribute("data-busy", ""); else b.removeAttribute("data-busy");
+  b.querySelector("span").textContent = on ? "Sending…" : "Send request";
+}
+function finish(text){
+  if(text) $("done-text").textContent = text;
+  form.hidden = true; $("done").hidden = false; $("done").querySelector("h3").focus({preventScroll:true});
+  if($("done").getBoundingClientRect().top < 0) $("quote").scrollIntoView();
+}
+function again(){ form.hidden = false; $("done").hidden = true; }
+$("again").addEventListener("click", function(){ again(); show(0, true); });
+form.addEventListener("submit", function(ev){
+  ev.preventDefault();
+  if(form._gotcha.value) return;                          /* spam trap */
+  var bad = NEEDS[step].filter(function(k){ return !check(k); });
+  if(bad.length){ form.elements[bad[0]].focus(); return; }
+  if(step < 2){ show(step + 1, true); return; }
+  $("form-msg").innerHTML = "";
+  var text = summaryText();
+  if(!FORM_ENDPOINT){
+    window.location.href = "sms:"+SMS_NUMBER+"?&body="+encodeURIComponent(text);
+    return;
+  }
+  busy(true);
+  fetch(FORM_ENDPOINT, {
+    method:"POST", headers:{ "Accept":"application/json", "Content-Type":"application/json" },
+    body: JSON.stringify({
+      name:val("name"), phone:val("phone"), email:val("email"), suburb:val("suburb"), vehicle:val("vehicle"),
+      size:form.size.value, package:CATALOG[pack()].name, addons:addNames(),
+      preferred_day:val("date"), notes:val("notes"), estimate:$("est").textContent, message:text
+    })
+  }).then(function(r){
+    if(!r.ok) throw new Error("bad status");
+    busy(false); form.reset(); allAdds = false; layout(); estimate(); finish();
+  }).catch(function(){
+    busy(false);
+    fail("Your request didn't send. Your details are still here, so try again, or call or text 0477 573 182.");
+  });
+});
 </script>
+
 </body>
 </html>

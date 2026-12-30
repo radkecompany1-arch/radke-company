@@ -1,0 +1,54 @@
+# Radke Company
+
+> Mobile car detailing in South East Queensland, Australia. Radke Company comes to the customer's home or work across South Brisbane, Logan, Ipswich and surrounding areas.
+
+- Website: https://radkecompany1-arch.github.io/radke-company/
+- Phone or text: 0477 573 182 (+61 477 573 182)
+- Instagram: https://www.instagram.com/radke_company/
+- Google reviews: https://g.page/r/CcFv259Yv8XIEAI/review
+- ABN: 28 799 804 357
+
+## Packages
+
+Prices are in Australian dollars for an average-sized vehicle. Small cars are 5% less. Large vehicles (big SUVs, vans, utes) are 5% more.
+
+- Simple interior and exterior: $95. Wash outside, vacuum and wipe inside. Best value if you want both done together.
+- Simple interior: $60. Vacuum cabin and boot, wipe surfaces and interior glass.
+- Simple exterior: $65. Hand wash, wheel dressing, underbody rinse, dry and exterior glass.
+- Premium interior (fabric seats): $150. Full interior plus carpet extraction and fabric seat extraction.
+- Premium interior (leather seats): $130. Full interior plus carpet extraction and leather clean and condition.
+
+## Add-ons
+
+- Underbody detail: $30. Deeper clean underneath the vehicle.
+- Excessive pet hair: $40. Extra time for heavy embedded pet hair.
+- Excessive mess: $50. Heavy dirt, spills or buildup beyond a standard interior.
+- Stain removal: $25 per area. Targeted treatment for a marked spot.
+- Single area carpet extraction: $25 per area. One carpet zone — e.g. driver's side.
+- Odour removal: $45. Odour treatment after the interior is cleaned.
+- Garbage disposal: $25. Removal of a large amount of rubbish from the vehicle.
+- Engine bay: $15. Safe clean of the engine bay.
+- Filthy boot / cargo: $25. Extra clean of a dirty boot, tray or cargo area.
+- Leather seat protection: $60. Protective treatment applied after a leather clean and condition.
+- Extra dirty carpet: $15. Additional charge for carpet that's heavily soiled.
+
+## Booking and payment
+
+- Request a quote with the form at https://radkecompany1-arch.github.io/radke-company/#quote, or call or text 0477 573 182.
+- The website shows an estimate. Radke Company confirms the exact quote before anything is booked.
+- Quotes are valid for 14 days.
+- Cancelling is free until Radke Company arrives on site. After that, a cancellation fee of 35% of the quoted price applies.
+- Prepaid jobs that can't be completed are fully refunded.
+- Payment is by PayID or bank transfer after the job. An invoice and receipt are provided.
+- Not sure if a suburb is covered? Include it in the quote request, or call or text to check.
+
+## Pages
+
+- [Packages and prices](https://radkecompany1-arch.github.io/radke-company/#packages)
+- [Before and after photos](https://radkecompany1-arch.github.io/radke-company/#work)
+- [How it works](https://radkecompany1-arch.github.io/radke-company/#how)
+- [Common questions](https://radkecompany1-arch.github.io/radke-company/#faq)
+- [Get a quote](https://radkecompany1-arch.github.io/radke-company/#quote)
+- [Terms](https://radkecompany1-arch.github.io/radke-company/terms.html)
+- [Cancellation and refund policy](https://radkecompany1-arch.github.io/radke-company/refunds.html)
+- [Privacy](https://radkecompany1-arch.github.io/radke-company/privacy.html)
